@@ -1,0 +1,62 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "icon128.png",
+         "16": "icon16.png",
+         "256": "icon256.png",
+         "48": "icon48.png"
+      },
+      "default_title": "Take Note"
+   },
+   "background": {
+      "service_worker": "js/background.js"
+   },
+   "commands": {
+      "_execute_action": {
+         "suggested_key": {
+            "default": "Alt+Shift+O"
+         }
+      }
+   },
+   "description": "Connect your browser with your notes in Obsidian. Obsidian Web is a customizable web clipper for Obsidian with advanced features.",
+   "icons": {
+      "128": "icon128.png",
+      "16": "icon16.png",
+      "256": "icon256.png",
+      "48": "icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtK/DoNfRW6lUzV7il+jRZs+SDxQUPVIAdLObYhe2DShJQvprhCv4Tf9lciGUU9OfP5oEGefo7cyDoUF3H4CY2qwLcppuCpXW6aPtMLX9S/9XO+h2Bhh2HWQkeLgP1JGc/XXgP/QFoPjTAqucyRHKXUs4BryZVD23QNwn9JyeeWAEgydNFWWFqs9291SkQl2THsTvO1nnYC9aY0v4aDIbZNyAANAmkgZP1J+ulwiRNF16tQOmqQwfzLlXJ1t24VlAXmqq/sqK5+T5iGFd752MK+q/st0YUNbTSV7p6O9bh4XKg+W3yjWt2EoaOm6EPHwLJzwtYwEYr+XR1Ofw1UqaFwIDAQAB",
+   "manifest_version": 3,
+   "name": "Obsidian Web",
+   "optional_host_permissions": [
+      "https://*/*",
+      "http://*/*"
+   ],
+   "optional_permissions": [
+      "tabs"
+   ],
+   "options_page": "options.html",
+   "permissions": [
+      "storage",
+      "activeTab",
+      "scripting"
+   ],
+   "sandbox": {
+      "pages": [
+         "handlebars.html"
+      ]
+   },
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "3.5.0",
+   "web_accessible_resources": [
+      {
+         "matches": [
+            "\u003Call_urls>"
+         ],
+         "resources": [
+            "options.html",
+            "handlebars.html"
+         ]
+      }
+   ]
+}
